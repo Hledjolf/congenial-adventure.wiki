@@ -14,7 +14,8 @@
 					Astral, Ethereal, Extraplanar, 
 					Velium, Acrylia, 
 					Local1, Local2, Local3, Local4)
-	- Criticals	(Melee, Range, Magic, Healing)
+	- Critical Chance	(Melee, Range, Magic, Healing)
+	- Critical Multiplier	(Melee, Range, Magic, Healing)
 	- Faction (stretch)
 	- Armor 	(piercing, crushing, slashing) 
 	- Virtues	(Achievement, Charity, Cheerfulness, Cleanliness, Creativity, 
