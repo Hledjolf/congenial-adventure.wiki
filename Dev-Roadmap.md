@@ -2,9 +2,11 @@ The foundation is:
 
 - Basic raw stat / skill numbers 
 
-	Raws can only update on specific events like levelling up
-	Keep a log of these events for each toon, for troubleshooting
-	- Stretch goal: If there are choices, construct a template that automatically updates when you ding
+	- Raws can only update on specific events like leveling up
+	- Keep a log of these events for each toon, for troubleshooting
+	- Stretch goal: If there are choices regarding the path you select,  
+		talent points or AAs or similar,
+		construct a template that automatically updates when you ding
 
 	Adjustment path: Effects adjust raws, raws adjust 
 
