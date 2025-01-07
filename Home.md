@@ -7,3 +7,6 @@ Design brainstorm pages dumped here.
 [Raw Stats](Raw-Stats)
 
 [Power Curve](Power-Curve)
+
+[Virtue System](Virtue-System)
+Tailor-make quests based on player behavior
